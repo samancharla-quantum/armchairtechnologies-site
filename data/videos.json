@@ -1,0 +1,18 @@
+{
+  "_readme": "The site shows only objects inside items. Copy an object from _examples, paste it into items, and replace the sample text. url is the address in the browser bar on the video page. A normal watch-page address plays in the page. Any other address becomes a link. date looks like 2026-03-01. The newest date is listed first.",
+  "items": [],
+  "_examples": [
+    {
+      "title": "EXAMPLE — not shown on the site",
+      "date": "2026-01-15",
+      "description": "One or two sentences. Replace this. A watch-page address plays in the page.",
+      "url": "https://www.youtube.com/watch?v=VIDEO_ID"
+    },
+    {
+      "title": "EXAMPLE — not shown on the site",
+      "date": "2026-01-15",
+      "description": "Same fields when the video page address ends in a number.",
+      "url": "https://vimeo.com/123456789"
+    }
+  ]
+}
