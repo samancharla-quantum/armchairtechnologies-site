@@ -1,0 +1,13 @@
+{
+  "_readme": "The site shows only objects inside items. Copy an object from _examples, paste it into items, and replace the sample text. image is optional — delete that line if there is no picture. date looks like 2026-03-01. The newest date is listed first.",
+  "items": [],
+  "_examples": [
+    {
+      "title": "EXAMPLE — not shown on the site",
+      "date": "2026-01-15",
+      "summary": "One or two sentences. Replace this.",
+      "link": "https://example.com/your-article",
+      "image": "/assets/img/your-picture.jpg"
+    }
+  ]
+}
